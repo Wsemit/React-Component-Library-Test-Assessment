@@ -1,0 +1,57 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Input component matches snapshot with default props 1`] = `
+<div>
+  <div
+    class="inputWrapper"
+  >
+    <input
+      class="inputField"
+      placeholder="Type here..."
+      type="text"
+      value=""
+    />
+  </div>
+</div>
+`;
+
+exports[`Input component matches snapshot with password type and clearable 1`] = `
+<div>
+  <div
+    class="inputWrapper"
+  >
+    <input
+      class="inputField"
+      placeholder="Password"
+      type="password"
+      value=""
+    />
+    <button
+      class="iconButton"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-eye"
+        fill="none"
+        height="18"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="18"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"
+        />
+        <circle
+          cx="12"
+          cy="12"
+          r="3"
+        />
+      </svg>
+    </button>
+  </div>
+</div>
+`;

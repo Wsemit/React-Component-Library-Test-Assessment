@@ -1,0 +1,36 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`SidebarMenu component matches snapshot when open with nested items 1`] = `
+<div>
+  <div
+    class="overlay"
+  />
+  <div
+    class="sidebar"
+    style="transform: translateX(100%);"
+  >
+    <nav
+      class="menu"
+    >
+      <div
+        class="menuItem"
+      >
+        <div
+          class="label"
+        >
+          Dashboard
+        </div>
+      </div>
+      <div
+        class="menuItem"
+      >
+        <div
+          class="label"
+        >
+          Settings
+        </div>
+      </div>
+    </nav>
+  </div>
+</div>
+`;
